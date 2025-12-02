@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kallyas - Basic Conversion</title>
+<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Kallyas.</div>
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Works</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img class="hero-bg" src="./pics/annie-spratt-QckxruozjRg-unsplash.jpg" alt="team meeting">
+    <div class="hero-content container">
+      <h1>Helping Business And Companies<br>Innovate Transform And Lead</h1>
+      <p>We create beautiful digital experiences that help brands grow. Simple, modern and responsive designs.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#">Start Now</a>
+        <a class="btn ghost" href="#">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features container">
+    <div class="feature">
+      <h3>Product Concept & Strategy</h3>
+      <p>Research-driven strategies to help you grow.</p>
+    </div>
+    <div class="feature">
+      <h3>Design & Concepts</h3>
+      <p>Clean, modern and user-centered designs.</p>
+    </div>
+    <div class="feature">
+      <h3>SEO & Marketing Solutions</h3>
+      <p>Grow traffic and conversions with targeted campaigns.</p>
+    </div>
+  </section>
+
+  <section class="services container">
+    <h2>Best services for Visual Perfection</h2>
+    <p class="lead">We provide a variety of services to help your business succeed online.</p>
+    <div class="services-grid">
+      <div class="service-card"><h4>Strategy</h4><p>Planning & roadmaps.</p></div>
+      <div class="service-card"><h4>Marketing</h4><p>Digital campaigns.</p></div>
+      <div class="service-card"><h4>Technology</h4><p>Modern development.</p></div>
+      <div class="service-card"><h4>Ecommerce</h4><p>Storefronts & payments.</p></div>
+      <div class="service-card"><h4>Branding</h4><p>Identity & collateral.</p></div>
+      <div class="service-card"><h4>SEO Identity</h4><p>Visibility & analytics.</p></div>
+    </div>
+  </section>
+
+  <section class="promo">
+    <div class="container promo-inner">
+      <div class="promo-text">
+        <h3>Detailed business plans & the most effective results</h3>
+        <p>We combine strategy, design, and technology to deliver measurable results.</p>
+        <a class="btn ghost" href="#">Start Now</a>
+      </div>
+      <div class="promo-image">
+        <img src="./pics/mario-gogh-VBLHICVh-lI-unsplash.jpg" alt="office interior">
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio container">
+    <h2>Recent Work</h2>
+    <div class="portfolio-grid">
+      <img src="./pics/andy-holmes-ErbcPR6StBk-unsplash.jpg" alt="proj 1">
+      <img src="./pics/aniket-narula-BCwR66uDfEU-unsplash.jpg" alt="proj 2">
+      <img src="./pics/himanshu-choudhary-a-jK42p05XE-unsplash.jpg" alt="proj 3">
+      <img src="./pics/mahbod-akhzami-xW7L8MnnBdA-unsplash.jpg" alt="proj 4">
+    </div>
+  </section>
+
+  <section class="contact container">
+    <div class="contact-left">
+      <h3>Want to have a professional project? Let's talk about it.</h3>
+      <p>Send details and we will get back to you.</p>
+      <p><strong>Phone:</strong> +1 234 567 890</p>
+    </div>
+    <form class="contact-form" action="#" method="post">
+      <input type="text" name="name" placeholder="Full name" required>
+      <input type="email" name="email" placeholder="Email address" required>
+      <input type="text" name="subject" placeholder="Subject">
+      <textarea name="message" placeholder="Your message" rows="6"></textarea>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Kallyas. &copy; <span id="year"></span></div>
+      <div class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
